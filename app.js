@@ -11,7 +11,7 @@
 // Replace with the seller's WhatsApp number.
 // Include country code, without + or spaces.
 
-const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+const WHATSAPP_NUMBER = "917907515773";
 
 const STORAGE_KEY = "cira_ethnic_v1_products";
 
