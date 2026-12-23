@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Cira Ethnic clothing collection. Discover expressive styles and enquire directly through WhatsApp.">
+  <title>Products | Cira Ethnic</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body data-page="products">
+
+  <!-- Announcement -->
+  <div class="announcement">
+    Discover pieces that express you.
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a href="index.html" class="wordmark">
+      <span class="wordmark-main">CIRA</span>
+      <span class="wordmark-sub">ETHNIC</span>
+    </a>
+
+    <nav class="desktop-nav">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="products.html" data-nav="products">Products</a>
+      <a href="about.html" data-nav="about">About</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="https://wa.me/91XXXXXXXXXX" class="text-link" target="_blank" rel="noopener">
+        Contact
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Page Introduction -->
+    <section class="page-intro section-pad">
+      <p class="eyebrow">THE CIRA COLLECTION</p>
+
+      <h1 class="page-title">
+        Pieces to <em>express.</em>
+      </h1>
+
+      <p class="page-description">
+        Explore our collection of carefully selected styles,
+        patterns and details. Find something that feels like you.
+      </p>
+    </section>
+
+    <!-- Product Catalogue -->
+    <section class="catalogue-section section-pad">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">OUR COLLECTION</p>
+          <h2>All products</h2>
+        </div>
+
+        <span class="product-count" id="catalogueCount">
+          Explore the collection
+        </span>
+      </div>
+
+      <!-- Products are generated through app.js -->
+      <div class="product-grid" id="productGrid">
+        <p class="loading-message">Loading collection...</p>
+      </div>
+
+    </section>
+
+    <!-- Enquiry Section -->
+    <section class="contact-section section-pad">
+      <p class="eyebrow">NEED MORE INFORMATION?</p>
+
+      <h2>Found something you love?</h2>
+
+      <p>
+        Contact us directly to know more about product availability,
+        sizes and pricing.
+      </p>
+
+      <a
+        href="https://wa.me/91XXXXXXXXXX"
+        class="button button-dark"
+        target="_blank"
+        rel="noopener"
+      >
+        Enquire on WhatsApp
+      </a>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <a href="index.html" class="wordmark">
+      <span class="wordmark-main">CIRA</span>
+      <span class="wordmark-sub">ETHNIC</span>
+    </a>
+
+    <p>Style is a way to express yourself.</p>
+
+    <span class="footer-copy">
+      © <span id="currentYear"></span> Cira Ethnic
+    </span>
+  </footer>
+
+  <!-- Product Details Modal -->
+  <div class="modal-backdrop hidden" id="productModal">
+
+    <div class="product-modal">
+
+      <button class="modal-close" id="modalClose" aria-label="Close">
+        &times;
+      </button>
+
+      <div class="modal-image-wrap">
+        <img id="modalImage" src="" alt="Selected product">
+      </div>
+
+      <div class="modal-content">
+
+        <p class="eyebrow">CIRA ETHNIC</p>
+
+        <h2 id="modalName"></h2>
+
+        <p id="modalDescription"></p>
+
+        <div class="detail-row">
+          <span>Colour</span>
+          <span id="modalColour"></span>
+        </div>
+
+        <div class="detail-row">
+          <span>Details</span>
+          <span id="modalDetails"></span>
+        </div>
+
+        <div class="detail-row">
+          <span>Availability</span>
+          <span id="modalAvailability"></span>
+        </div>
+
+        <a
+          href="#"
+          class="button button-dark"
+          id="modalWhatsapp"
+          target="_blank"
+          rel="noopener"
+        >
+          Enquire about this product
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
